@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-Script: hipotenusa.py
-Descrição: Calcula o quadrado da hipotenusa de um triângulo retângulo
-           a partir de dois lados inteiros positivos fornecidos na linha de comando.
-Autor: [Heric Yuji Silveira Sebata]
-"""
 
 import sys
 import math
